@@ -1,30 +1,17 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/waalidcyber/waalidcyber/main/assets/banner.svg" alt="Walid Sabri, networks, cloud and cybersecurity" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:2B0B57,50:7B2FF7,100:F107A3&text=Walid%20Sabri&fontColor=ffffff&fontSize=72&fontAlignY=36&desc=Networks,%20cloud%20and%20cybersecurity&descAlignY=58&descSize=22&animation=fadeIn" alt="Walid Sabri, networks, cloud and cybersecurity"/>
+
+<a href="https://www.linkedin.com/in/walid-sabri-b01412358/">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=F107A3&center=true&vCenter=true&width=760&height=60&lines=Cybersecurity+student+in+Morocco;Looking+for+an+internship+in+Casablanca;Available+from+January+2027" alt="Cybersecurity student in Morocco, looking for an internship in Casablanca from January 2027"/>
+</a>
 
 <br/>
 <br/>
 
-# Hi, I'm Walid Sabri
-
-### Networks, cloud and cybersecurity student in Morocco
-
-I build security projects to understand how attacks work and how to detect them.
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Contact_me-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/walid-sabri-b01412358/)
-[![Projects](https://img.shields.io/badge/Projects-See_the_code-1D3763?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waalidcyber?tab=repositories)
-[![Internship](https://img.shields.io/badge/Internship-January_2027-E0A800?style=for-the-badge)](https://www.linkedin.com/in/walid-sabri-b01412358/)
-
-<br/>
-
-[About me](#about-me) &nbsp;|&nbsp;
-[Skills](#skills) &nbsp;|&nbsp;
-[Projects](#projects) &nbsp;|&nbsp;
-[Security architecture](#security-architecture) &nbsp;|&nbsp;
-[Monitoring](#monitoring-workflow) &nbsp;|&nbsp;
-[Contact](#contact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Contact_me-7B2FF7?style=for-the-badge)](https://www.linkedin.com/in/walid-sabri-b01412358/)
+[![Projects](https://img.shields.io/badge/GitHub-See_my_projects-B01CCB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waalidcyber?tab=repositories)
+[![Internship](https://img.shields.io/badge/Internship-January_2027-F107A3?style=for-the-badge)](https://www.linkedin.com/in/walid-sabri-b01412358/)
 
 </div>
 
@@ -33,7 +20,6 @@ I build security projects to understand how attacks work and how to detect them.
 > [!IMPORTANT]
 > **I'm looking for a 3-month end-of-studies internship in Casablanca, starting January 2027.**
 > My fields are cybersecurity, cloud and networks.
-> The best way to reach me is [LinkedIn](https://www.linkedin.com/in/walid-sabri-b01412358/).
 
 ---
 
@@ -54,7 +40,7 @@ I build security projects to understand how attacks work and how to detect them.
 </td>
 <td width="50%" valign="top">
 
-### What interests me
+### What I like working on
 
 - Network security
 - Security monitoring and SOC work
@@ -90,28 +76,21 @@ class WalidSabri:
 
 <div align="center">
 
-### Languages
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=2200&pause=700&color=7B2FF7&center=true&vCenter=true&width=700&height=45&lines=Python+and+Flask;Linux+and+VirtualBox;TCP/IP,+routing+and+switching;Nmap+and+security+monitoring" alt="Python, Flask, Linux, VirtualBox, TCP/IP, Nmap"/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<br/>
+<br/>
 
-### Frameworks and databases
+<img src="https://skillicons.dev/icons?i=python,php,java,js,flask,react,express,mysql,postgres,prisma,linux,git,github&perline=13" alt="Python, PHP, Java, JavaScript, Flask, React, Express, MySQL, PostgreSQL, Prisma, Linux, Git, GitHub"/>
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+<br/>
+<br/>
 
-### Systems and tools
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
+![Nmap](https://img.shields.io/badge/Nmap-2B0B57?style=for-the-badge)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-5A1FB8?style=for-the-badge&logo=virtualbox&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-7B2FF7?style=for-the-badge)
+![Zabbix](https://img.shields.io/badge/Zabbix-B01CCB?style=for-the-badge)
+![Machine learning](https://img.shields.io/badge/Machine_learning-F107A3?style=for-the-badge)
 
 </div>
 
@@ -135,9 +114,7 @@ class WalidSabri:
 
 ### Banque Unity & CyberShield AI
 
-![Security](https://img.shields.io/badge/Banking_security-E0A800?style=flat-square)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Topic](https://img.shields.io/badge/Banking_security-7B2FF7?style=for-the-badge)
 
 A simulated bank with a security dashboard, and a study comparing four anomaly detection models.
 
@@ -148,16 +125,16 @@ A simulated bank with a security dashboard, and a study comparing four anomaly d
 - SQL injection
 - Banking fraud
 
-[**See the code**](https://github.com/waalidcyber/banque-unity-cybershield-aiv1)
+<img src="https://skillicons.dev/icons?i=php,mysql,js" alt="PHP, MySQL, JavaScript"/>
+
+[![Code](https://img.shields.io/badge/See_the_code-2B0B57?style=flat-square&logo=github&logoColor=white)](https://github.com/waalidcyber/banque-unity-cybershield-aiv1)
 
 </td>
 <td width="50%" valign="top">
 
 ### NeuroSecure
 
-![Security](https://img.shields.io/badge/Application_security-2E8BC0?style=flat-square)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Topic](https://img.shields.io/badge/Application_security-B01CCB?style=for-the-badge)
 
 A hospital management application with security modules built in.
 
@@ -168,7 +145,9 @@ A hospital management application with security modules built in.
 - Intrusion detection
 - Clinical assistant using RAG
 
-[**See the code**](https://github.com/waalidcyber/neurosecure-hospital-cybersecurity)
+<img src="https://skillicons.dev/icons?i=python,flask,mysql" alt="Python, Flask, MySQL"/>
+
+[![Code](https://img.shields.io/badge/See_the_code-2B0B57?style=flat-square&logo=github&logoColor=white)](https://github.com/waalidcyber/neurosecure-hospital-cybersecurity)
 
 </td>
 </tr>
@@ -177,9 +156,7 @@ A hospital management application with security modules built in.
 
 ### PhishGuard Pro
 
-![Security](https://img.shields.io/badge/Phishing_detection-D64545?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Topic](https://img.shields.io/badge/Phishing_detection-F107A3?style=for-the-badge)
 
 A web application that checks messages and links for signs of phishing.
 
@@ -190,16 +167,16 @@ A web application that checks messages and links for signs of phishing.
 - Analysis history
 - Security-awareness pages
 
-[**See the code**](https://github.com/waalidcyber/PhishGuard-Pro)
+<img src="https://skillicons.dev/icons?i=python,flask,js" alt="Python, Flask, JavaScript"/>
+
+[![Code](https://img.shields.io/badge/See_the_code-2B0B57?style=flat-square&logo=github&logoColor=white)](https://github.com/waalidcyber/PhishGuard-Pro)
 
 </td>
 <td width="50%" valign="top">
 
 ### Khouribga Portal
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Topic](https://img.shields.io/badge/Web_application-5A1FB8?style=for-the-badge)
 
 A web application with an interface in French and Arabic.
 
@@ -209,6 +186,8 @@ A web application with an interface in French and Arabic.
 - Express backend
 - PostgreSQL database
 - Prisma ORM
+
+<img src="https://skillicons.dev/icons?i=react,express,postgres,prisma" alt="React, Express, PostgreSQL, Prisma"/>
 
 *The code is not public yet.*
 
@@ -248,13 +227,13 @@ flowchart LR
     E -.logs.-> F
     F --> G[Alerts and investigation]
 
-    style A fill:#D64545,color:#fff
-    style B fill:#E0A800,color:#000
-    style C fill:#E0A800,color:#000
-    style D fill:#2E8BC0,color:#fff
-    style E fill:#2E8BC0,color:#fff
-    style F fill:#1F9D73,color:#fff
-    style G fill:#1D3763,color:#fff
+    style A fill:#2B0B57,color:#fff,stroke:#7B2FF7
+    style B fill:#5A1FB8,color:#fff,stroke:#7B2FF7
+    style C fill:#5A1FB8,color:#fff,stroke:#7B2FF7
+    style D fill:#7B2FF7,color:#fff,stroke:#B01CCB
+    style E fill:#7B2FF7,color:#fff,stroke:#B01CCB
+    style F fill:#B01CCB,color:#fff,stroke:#F107A3
+    style G fill:#D1068D,color:#fff,stroke:#F107A3
 ```
 
 ---
@@ -272,12 +251,12 @@ flowchart LR
     D --> F[Dashboard]
     E --> F
 
-    style A fill:#2E8BC0,color:#fff
-    style B fill:#2E8BC0,color:#fff
-    style C fill:#1F9D73,color:#fff
-    style D fill:#E0A800,color:#000
-    style E fill:#D64545,color:#fff
-    style F fill:#1D3763,color:#fff
+    style A fill:#2B0B57,color:#fff,stroke:#7B2FF7
+    style B fill:#5A1FB8,color:#fff,stroke:#7B2FF7
+    style C fill:#7B2FF7,color:#fff,stroke:#B01CCB
+    style D fill:#B01CCB,color:#fff,stroke:#F107A3
+    style E fill:#B01CCB,color:#fff,stroke:#F107A3
+    style F fill:#D1068D,color:#fff,stroke:#F107A3
 ```
 
 ---
@@ -291,19 +270,15 @@ flowchart LR
 
 ---
 
-## Contact
-
 <div align="center">
 
-**Have an internship or a project in cybersecurity, cloud or networks?**
+## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Walid_Sabri-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/walid-sabri-b01412358/)
-[![GitHub](https://img.shields.io/badge/GitHub-waalidcyber-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waalidcyber)
+**Have an internship in cybersecurity, cloud or networks?**
 
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Walid_Sabri-7B2FF7?style=for-the-badge)](https://www.linkedin.com/in/walid-sabri-b01412358/)
+[![GitHub](https://img.shields.io/badge/GitHub-waalidcyber-F107A3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waalidcyber)
 
-**Walid Sabri**
-
-Networks, cloud and cybersecurity
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:F107A3,50:7B2FF7,100:2B0B57" alt=""/>
 
 </div>
